@@ -1,1 +1,1 @@
-Welcome to the PdM-mostra2025 wiki!
+<p>Repositório para o desenvolvimento da aplicação relacionada aos jogos utilizados para o desenvolvimento do jogo para a mostra cultural de 2025 
