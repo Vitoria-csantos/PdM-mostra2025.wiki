@@ -7,18 +7,20 @@
 <p>Text Widgets são widgets utilizados para as caixas de texto e explicações da aplicação.<p>
 <br>
 
-<img width="250" alt="Text Widget" src="https://github.com/user-attachments/assets/5b79f208-0161-492f-aef5-61a7ad466e43" />
+<img width="250" alt="Text Widget" src="
+![image](https://github.com/user-attachments/assets/cf826c61-6c34-46c4-99ab-de161d85c4a4)" />
 
-<h4> Bottom Navigation Bar
-<p>Utilizado para a criação de uma aba de navegação parte de baixo da aplicação, com botões para as respectivas funções.<p>
-<br>
-<img width="250" alt="bottomNavBar Widget" src="https://github.com/user-attachments/assets/4fb3fafe-3b05-41cf-b91c-6b437386d714" />
+<h4> Primeira página <h4>
+<img width="250" alt="páginas" src="
+![image](https://github.com/user-attachments/assets/83dcce7f-61ac-4947-8899-88502c317938)
+" />
 
 
-<h4> Button <h4>
-<p>Os botões são uma parte fundamental para o desenvolvimento da navegação no aplicativo mobile.<p>
-<img width="250" alt="Button 1" src="https://github.com/user-attachments/assets/a86254b3-d767-406e-920d-b9e99cc9c93d" />
-<img width="250" alt="Button 2" src="https://github.com/user-attachments/assets/73ee66a7-ec9e-48f9-8cc4-ae943ff91723" />
+<h4> Menu drawer <h4>
+<img width="250" alt="Button 1" src="
+![image](https://github.com/user-attachments/assets/a3f35714-4b1b-4636-826c-2a33af044961)
+" />
+
 
 
 
