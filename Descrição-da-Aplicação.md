@@ -15,7 +15,7 @@
 </ul>
 
 <h3>Mapa da Aplicação</h3>
-<p>Na aplicação, a pagina inicial conta com uma contextualização do objetivo da aplicação. Com uma aba inferior com dois ícones, sendo eles botões, o primeiro ícone é o de uma casa que faz o usuário retornar a pagina inicial da aplicação. O segundo é um controle que leva para a pagina dos jogos e suas descrições. Ao clicar na imagem dos jogos, uma nova pagina com a descrição do jogo selecionado é aberta, contendo sua ficha técnica. Cada jogo tem sua respectiva Pagina de ficha técnica</p>
+<p>A página inicial da aplicação tem três jogos usados como inspiração na criação do jogo. Ao clicar em algum dos jogos, o usuário é levado para a segunda página, que contém as informações do jogo. Voltando para a página inicial, na barra superior, há três riscos que, quando apertados, mostram um menu drawer indicando a página inicial e o perfil do usuário.</p>
 <img width="1403" alt="Mapa de navegação da Aplicação" src="https://github.com/user-attachments/assets/74e5d898-9ed8-45a6-b65b-1250324ad3e8" />
 
 <br>
