@@ -36,5 +36,8 @@
 <img width="600" alt="página dos jogos" src="
 https://github.com/Vitoria-csantos/PdM-mostra2025/blob/main/imagensapp/Captura%20de%20tela%202025-05-22%20194907.png"/>
 
+<h3>Diagrama de classes</h3>
+[Diagrama ](https://github.com/Vitoria-csantos/PdM-mostra2025/blob/main/imagensapp/Captura%20de%20tela%202025-05-22%20212720.png)
+
 
 
