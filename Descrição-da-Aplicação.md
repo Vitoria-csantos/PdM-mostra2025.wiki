@@ -16,7 +16,7 @@
 
 <h3>Mapa da Aplicação</h3>
 <p>A página inicial da aplicação tem três jogos usados como inspiração na criação do jogo. Ao clicar em algum dos jogos, o usuário é levado para a segunda página, que contém as informações do jogo. Voltando para a página inicial, na barra superior, há três riscos que, quando apertados, mostram um menu drawer indicando a página inicial e o perfil do usuário.</p>
-<img width="1403" alt="Mapa de navegação da Aplicação" src="!![image](https://github.com/user-attachments/assets/a75c14db-6896-43e2-bd56-ebed7d09b645)"/>
+<img width="600" alt="mapa" src="![Image](https://github.com/user-attachments/assets/f4090e6a-1c31-45aa-a312-43a7aa3aeb80)"/>
 
 <br>
 
