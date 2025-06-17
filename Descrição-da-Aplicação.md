@@ -16,25 +16,25 @@
 
 <h3>Mapa da Aplicação</h3>
 <p>A página inicial da aplicação tem três jogos usados como inspiração na criação do jogo. Ao clicar em algum dos jogos, o usuário é levado para a segunda página, que contém as informações do jogo. Voltando para a página inicial, na barra superior, há três riscos que, quando apertados, mostram um menu drawer indicando a página inicial e o perfil do usuário.</p>
-<img width="600" alt="mapa" src="![Image](https://github.com/user-attachments/assets/f4090e6a-1c31-45aa-a312-43a7aa3aeb80)"/>
+<img width="600" alt="mapa" src="https://github.com/Vitoria-csantos/PdM-mostra2025/blob/main/imagensapp/mapaapp.jpg"/>
 
 <br>
 
 <h3>Pagina inicial</h3>
 
-<img width="600" alt="pagina inicial" src="![image](https://github.com/user-attachments/assets/db804a05-b91b-4726-a117-5796d9013b58)" />
+<img width="600" alt="pagina inicial" src="https://github.com/Vitoria-csantos/PdM-mostra2025/blob/main/imagensapp/paginaapp.jpg" />
 
 <br>
 
 <h3>Pagina dos jogos</h3>
-<img width="600" alt="pagina dos jogos" src="![image](https://github.com/user-attachments/assets/16164fe1-b479-46f5-b4d5-e8846e648bfb)"/>
+<img width="600" alt="pagina dos jogos" src="https://github.com/Vitoria-csantos/PdM-mostra2025/blob/main/imagensapp/telasapp.jpg"/>
 
 
 <br>
 
 <h3>Menu drawer</h3>
 <img width="600" alt="página dos jogos" src="
-![image](https://github.com/user-attachments/assets/a94e8191-db1d-4e31-bce2-a2b02d23a68c)"/>
+https://github.com/Vitoria-csantos/PdM-mostra2025/blob/main/imagensapp/Captura%20de%20tela%202025-05-22%20194907.png"/>
 
 
 
