@@ -2,9 +2,26 @@
 <p>O código foi feito com 3 abas.</p>
 <h3>Aba Main</h3>
 <p>Na aba Main, temos as configurações iniciais do projeto. É onde a página inicial da aplicação está. Nessa página, apresenta-se um código base para a criação das páginas com o Scaffold (indicando) que os widgets usados serão para o sistema android. Ao clicar nos posters inseridos, o usuário irá a uma página, com as informações sobre o jogo. A classe MyApp, que dá o pontapé para a configuração do aplicativo, tem o estado Stateless Widget, indicando que o widget dela é estático. Já a classe MyHomePage, onde estão inseridos os widgets gerais da aplicação, são Stateful Widgets, indicando maior flexibilidade na sua programação.</p>
+<img width="400" alt="pagina Main" src="https://github.com/user-attachments/assets/71a2ece7-f5e3-4fcd-81c4-6a38e8bb2a61"/><br>
+<br>
+<h3>Classe MyHomePage </h3> 
+<br>
+<img width="400"  src="https://github.com/user-attachments/assets/eb0e72e5-2d49-47ca-869f-6c4e45a103c4"/>
+
+
 
 <h3>Aba secondpage</h3>
-<p>Na aba secondpage, tem-se as informações do jogo clicado e tem um texto informativo informando ao usuário sua presença na segunda página da aplicação. Nessa aba, além das informações básicas do jogo, há um link levando para o trailer do jogo.</p>
+<p>Na aba secondpage, tem-se as informações do jogo "Alfred is a Bad Guy" e tem um texto informativo informando ao usuário sua presença na segunda página da aplicação.</p>
+<img width="400"  src="https://github.com/user-attachments/assets/1d793ece-848c-438d-a865-b3eb00d4fa80"/>
+
+<h3>Classe Jogos</h3>
+<p>A classe Jogos foi criada para que a lista contendo as informações do jogo funcionasse,no começo, o arquivo importa o arquivo por meio do codigo  import package:appjogos/pages/pagalfred.dart </p>
+<img width="400"  src="https://github.com/user-attachments/assets/e1b7171c-ea87-42f8-ad11-88ddc9689d94"/>
+
+
 
 <h3>Aba NavBar</h3>
 <p>A aba NavBar abriga o menu drawer, contendo informações sobre o login do usuário. Na construção do widget, é demandado que ele retorne uma drawer. Abaixo, está toda a configuração do menu drawer, desde suas cores até o estilo da fonte. Logo abaixo, está programado o ícone da home, onde, caso clicado, retornará para a página inicial.</p>
+<img width="400"  src="https://github.com/user-attachments/assets/ad70535c-dcd8-4679-a9e8-fac6d332e3e5"/>
+
+
