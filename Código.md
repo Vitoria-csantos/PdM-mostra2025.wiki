@@ -24,4 +24,16 @@
 <p>A aba NavBar abriga o menu drawer, contendo informações sobre o login do usuário. Na construção do widget, é demandado que ele retorne uma drawer. Abaixo, está toda a configuração do menu drawer, desde suas cores até o estilo da fonte. Logo abaixo, está programado o ícone da home, onde, caso clicado, retornará para a página inicial.</p>
 <img width="400"  src="https://github.com/user-attachments/assets/ad70535c-dcd8-4679-a9e8-fac6d332e3e5"/>
 
+<h3>Classe Game Item<h3>
+<p> a Classe Game Item é criada para armazenar atributos tipo Final String com Nome do Jogo, Sinopse, Produção e entre outros. 
+Ele tambem utiliza Um Map para organizar e localizar as Strings da classe de forma externa com Links.<br>
+
+<img width="405" height="235" alt="image" src="https://github.com/user-attachments/assets/a4ddbf67-788a-4d02-a466-b42582104506" />
+
+<h4>Constructor GameItem<h4>
+<p> O constructor acompanha todos os atributos tipo string e destaca por meio do termo _Required_ que todos estes itens para serem construidos devem possuir tais atributos preenchidos.<br>
+
+<img width="366" height="255" alt="image" src="https://github.com/user-attachments/assets/f1f6a44e-ab82-4eae-b535-a1ec6f6e3bb6" />
+
+
 
