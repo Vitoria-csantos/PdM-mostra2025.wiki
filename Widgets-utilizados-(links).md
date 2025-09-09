@@ -16,5 +16,3 @@
 <h3>Texto</h3><br>(https://docs.flutter.dev/ui/widgets/text)
 
 <h3>Imagens</h3><br>(https://api.flutter.dev/flutter/widgets/Image-class.html)
-
-//<h3></h3><br>()
