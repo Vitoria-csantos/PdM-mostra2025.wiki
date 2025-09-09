@@ -19,10 +19,27 @@
 
 ## SideBar
 
+<p> <h3> Finalidade da tela: </h3> 
+<p>A side bar foi criada com um intuito de navegação entre as páginas Meu perfil, contato e Sobre nós.
+.
+<br>
+<br>
+
 <img width="400" alt="sidebar" src="https://github.com/user-attachments/assets/df88a2a6-eddc-439f-9cfa-e81b56702ff8"/>
+
+<br>
+<br>
+
 <p> Ele foi criado utilizando um widget Drawer e containers de texto e ícones, atualmente possuem apenas importância estética.</p>
 
-## Pagina de Jogo "Alfred is a Bad Guy"
+## Pagina do Jogo "Alfred is a Bad Guy"
+
+<p> <h3> Finalidade da tela: </h3> 
+<p> Nessa tela, o usuário consegue ver uma sinopse do jogo, uma imagem do jogo que está apresentado e seu ano de lançamento.
+
+<br>
+<br>
+
 <img width="400" alt="pagina dos jogos" src="https://github.com/user-attachments/assets/7903c32d-b090-430b-8dc4-53443bc2f83d"/>
 
 <p>Ao clicar no Card do jogo, o usuário é transportado para uma pagina que possui informações sobre o jogo e uma seta que torna possível retornar à pagina inicial. As informações estão dentro de um Container para melhor formatação. A imagem é copiada do ícone do Card e expandida para criar uma header no aplicativo</p>
