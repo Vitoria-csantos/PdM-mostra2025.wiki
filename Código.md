@@ -35,5 +35,12 @@ Ele tambem utiliza Um Map para organizar e localizar as Strings da classe de for
 
 <img width="366" height="255" alt="image" src="https://github.com/user-attachments/assets/f1f6a44e-ab82-4eae-b535-a1ec6f6e3bb6" />
 
+<h4>Método Factory<h4>
+<p> O metodo Factory é um tipo de Constructor que permite maior controle com instâncias de classes.<br>
+<img width="591" height="258" alt="image" src="https://github.com/user-attachments/assets/1a829ad0-bf09-41d7-a854-f14e8c8a9e04" />
+
+<h4>Método Future <Void> <h4>
+<p> É utilizado para carregar as informações que irão ser apresentadas. rootBundle.loadString carrega arquivos em json da pasta Assets para a aplicação. Await é o comando que indica que o carregamento de informações deve ocorrer junto ao carregamento da aplicação.  Json.decode(response) converte o arquivo Json para um Map em Dart. SetState atualiza a interface da Aplicação. <br>
+<img width="781" height="214" alt="image" src="https://github.com/user-attachments/assets/bba8bb25-3a39-4325-8316-f84b27a106f1" />
 
 
